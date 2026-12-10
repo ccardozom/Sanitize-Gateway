@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extensionName__",
+  "version": "0.4.3",
+  "description": "__MSG_extensionDescription__",
+  "minimum_chrome_version": "119",
+  "permissions": [
+    "scripting",
+    "activeTab",
+    "storage"
+  ],
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "action": {
+    "default_title": "Sanitize Gateway",
+    "default_popup": "popup.html",
+    "default_icon": "icons/48.png"
+  },
+  "icons": {
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "https://*.chatgpt.com/*",
+    "https://*.gemini.google.com/*",
+    "https://*.grok.com/*",
+    "https://*.copilot.cloud.microsoft/*",
+    "https://*.copilot.microsoft.com/*",
+    "https://*.claude.ai/*",
+    "https://*.deepseek.com/*",
+    "https://*.perplexity.ai/*",
+    "https://*.aistudio.google.com/*",
+    "https://*.notebooklm.google.com/*",
+    "https://*.qwen.ai/*",
+    "https://*.kimi.com/*",
+    "https://*.meta.ai/*",
+    "https://*.huggingface.co/*",
+    "https://*.notion.com/*",
+    "https://*.replit.com/*",
+    "https://*.lovable.dev/*",
+    "https://*.manus.im/*",
+    "https://*.cursor.com/*",
+    "https://*.z.ai/*"
+  ],
+  "default_locale": "en"
+}

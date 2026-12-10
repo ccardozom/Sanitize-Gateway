@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"></head><body>
+<header><img src="icons/48.png" alt=""><div><h1>Sanitize Gateway</h1><small>v0.4.3 · <span data-i18n="localProtection"></span></small></div><button id="power" class="power" type="button" role="switch" aria-checked="false" data-i18n-aria="toggleLabel" disabled><span class="power-dot"></span><span id="power-label">...</span></button></header>
+<p data-i18n="intro"></p>
+<section id="diagnostic" aria-live="polite" data-i18n="checking"></section><h2 data-i18n="domains"></h2><ul id="domains"></ul>
+<form id="add"><label for="domain" data-i18n="domainLabel"></label><div class="line"><input id="domain" required data-i18n-placeholder="example"><button data-i18n="add"></button></div><label class="check"><input type="checkbox" id="sub"> <span data-i18n="subdomains"></span></label></form>
+<p id="status" role="status"></p><footer data-i18n="footer"></footer>
+<script src="popup.js"></script></body></html>
