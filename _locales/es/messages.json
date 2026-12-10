@@ -1,0 +1,136 @@
+{
+  "extensionDescription": {
+    "message": "Sanitiza archivos JSON antes de subirlos a sitios autorizados. Procesamiento local y automático."
+  },
+  "localProtection": {
+    "message": "Protección local"
+  },
+  "toggleLabel": {
+    "message": "Activar o desactivar temporalmente esta pestaña"
+  },
+  "intro": {
+    "message": "Protección local de archivos JSON. Solo se ejecuta en los sitios que autorices."
+  },
+  "checking": {
+    "message": "Comprobando pestaña…"
+  },
+  "domains": {
+    "message": "Dominios gestionados"
+  },
+  "domainLabel": {
+    "message": "Dominio o URL HTTPS"
+  },
+  "example": {
+    "message": "ejemplo.com"
+  },
+  "add": {
+    "message": "Añadir"
+  },
+  "subdomains": {
+    "message": "Incluir subdominios"
+  },
+  "footer": {
+    "message": "Recarga las pestañas afectadas después de cambiar la configuración. Las claves JSON no se anonimizan."
+  },
+  "credentials": {
+    "message": "No introduzcas credenciales."
+  },
+  "httpsOnly": {
+    "message": "Usa HTTPS; HTTP solo para pruebas locales."
+  },
+  "invalidDomain": {
+    "message": "Dominio no válido."
+  },
+  "loopback": {
+    "message": "No se admiten subdominios de localhost."
+  },
+  "contact": {
+    "message": "No se pudo contactar con la extensión."
+  },
+  "empty": {
+    "message": "Sin dominios configurados"
+  },
+  "disabled": {
+    "message": "Protección desactivada"
+  },
+  "permission": {
+    "message": "Permiso pendiente"
+  },
+  "registration": {
+    "message": "Registro pendiente"
+  },
+  "retry": {
+    "message": "Reactivar"
+  },
+  "granted": {
+    "message": "Permiso concedido. Activación global iniciada."
+  },
+  "pending": {
+    "message": "Permiso pendiente; dominio conservado."
+  },
+  "remove": {
+    "message": "Quitar"
+  },
+  "removed": {
+    "message": "Dominio eliminado manualmente. Recarga sus pestañas."
+  },
+  "saved": {
+    "message": "Dominio guardado. Activación global iniciada."
+  },
+  "savedPending": {
+    "message": "Dominio guardado; permiso pendiente. Puedes reactivarlo."
+  },
+  "resumed": {
+    "message": "Protección reactivada en esta pestaña."
+  },
+  "paused": {
+    "message": "Pausa temporal en esta pestaña."
+  },
+  "pauseWarning": {
+    "message": "Pausa temporal · Solo esta pestaña y este sitio. Los archivos se envían sin sanitizar."
+  },
+  "loaded": {
+    "message": "Protección cargada · Revisados: $CHECKED$ · Sanitizados: $SANITIZED$ · Bloqueados: $BLOCKED$",
+    "placeholders": {
+      "checked": {
+        "content": "$1"
+      },
+      "sanitized": {
+        "content": "$2"
+      },
+      "blocked": {
+        "content": "$3"
+      }
+    }
+  },
+  "notLoaded": {
+    "message": "Protección NO cargada en esta pestaña. Comprueba el dominio, sus permisos y recarga."
+  },
+  "notCheckable": {
+    "message": "No se puede comprobar esta pestaña. Abre una página web gestionada."
+  },
+  "invalidState": {
+    "message": "Estado inválido."
+  },
+  "unmanaged": {
+    "message": "Esta pestaña no pertenece a un dominio gestionado."
+  },
+  "changed": {
+    "message": "La pestaña ha cambiado de página."
+  },
+  "sanitized": {
+    "message": "Sanitizado"
+  },
+  "blocked": {
+    "message": "Sanitize Gateway: se bloqueó un archivo JSON. Comprueba su formato o tamaño (máximo 20 MB)."
+  },
+  "extensionName": {
+    "message": "Sanitize Gateway"
+  },
+  "startupError": {
+    "message": "No se pudo inicializar la protección. Recarga la extensión e inténtalo de nuevo."
+  },
+  "timeout": {
+    "message": "Tiempo de espera agotado."
+  }
+}

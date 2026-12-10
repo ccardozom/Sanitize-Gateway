@@ -1,0 +1,136 @@
+{
+  "extensionDescription": {
+    "message": "Automatically sanitizes JSON files before upload to authorized sites. Local processing."
+  },
+  "localProtection": {
+    "message": "Local protection"
+  },
+  "toggleLabel": {
+    "message": "Temporarily enable or disable protection in this tab"
+  },
+  "intro": {
+    "message": "Local JSON file protection. Runs only on authorized sites."
+  },
+  "checking": {
+    "message": "Checking tab…"
+  },
+  "domains": {
+    "message": "Managed domains"
+  },
+  "domainLabel": {
+    "message": "Domain or HTTPS URL"
+  },
+  "example": {
+    "message": "example.com"
+  },
+  "add": {
+    "message": "Add"
+  },
+  "subdomains": {
+    "message": "Include subdomains"
+  },
+  "footer": {
+    "message": "Reload affected tabs after changing settings. JSON keys are not anonymized."
+  },
+  "credentials": {
+    "message": "Do not enter credentials."
+  },
+  "httpsOnly": {
+    "message": "Use HTTPS; HTTP is only for local testing."
+  },
+  "invalidDomain": {
+    "message": "Invalid domain."
+  },
+  "loopback": {
+    "message": "Localhost subdomains are not supported."
+  },
+  "contact": {
+    "message": "Could not contact the extension."
+  },
+  "empty": {
+    "message": "No configured domains"
+  },
+  "disabled": {
+    "message": "Protection disabled"
+  },
+  "permission": {
+    "message": "Permission pending"
+  },
+  "registration": {
+    "message": "Registration pending"
+  },
+  "retry": {
+    "message": "Reactivate"
+  },
+  "granted": {
+    "message": "Permission granted. Global activation started."
+  },
+  "pending": {
+    "message": "Permission pending; domain retained."
+  },
+  "remove": {
+    "message": "Remove"
+  },
+  "removed": {
+    "message": "Domain removed manually. Reload its tabs."
+  },
+  "saved": {
+    "message": "Domain saved. Global activation started."
+  },
+  "savedPending": {
+    "message": "Domain saved; permission pending. You can reactivate it."
+  },
+  "resumed": {
+    "message": "Protection reactivated in this tab."
+  },
+  "paused": {
+    "message": "Temporarily paused in this tab."
+  },
+  "pauseWarning": {
+    "message": "Temporary pause · Only this tab and site. Files are uploaded without sanitization."
+  },
+  "loaded": {
+    "message": "Protection loaded · Checked: $CHECKED$ · Sanitized: $SANITIZED$ · Blocked: $BLOCKED$",
+    "placeholders": {
+      "checked": {
+        "content": "$1"
+      },
+      "sanitized": {
+        "content": "$2"
+      },
+      "blocked": {
+        "content": "$3"
+      }
+    }
+  },
+  "notLoaded": {
+    "message": "Protection NOT loaded in this tab. Check the domain and permissions, then reload."
+  },
+  "notCheckable": {
+    "message": "Cannot check this tab. Open a managed website."
+  },
+  "invalidState": {
+    "message": "Invalid state."
+  },
+  "unmanaged": {
+    "message": "This tab does not belong to a managed domain."
+  },
+  "changed": {
+    "message": "The tab has navigated to another page."
+  },
+  "sanitized": {
+    "message": "Sanitized"
+  },
+  "blocked": {
+    "message": "Sanitize Gateway: a JSON file was blocked. Check its format or size (maximum 20 MB)."
+  },
+  "extensionName": {
+    "message": "Sanitize Gateway"
+  },
+  "startupError": {
+    "message": "Protection could not initialize. Reload the extension and try again."
+  },
+  "timeout": {
+    "message": "Request timed out."
+  }
+}
